@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <!-- Back Button -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="start"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="20dp">
+
+            <ImageButton
+                android:id="@+id/backButton"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:src="@android:drawable/ic_menu_revert"
+                android:background="@drawable/button_secondary"
+                android:backgroundTint="@null"
+                android:padding="10dp"
+                android:contentDescription="Back"
+                android:scaleType="fitCenter" />
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Prijava"
+            android:textSize="26sp"
+            android:textColor="#d4af37"
+            android:textStyle="bold"
+            android:fontFamily="serif"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Prijavite se sa email adresom i lozinkom koje ste dobili od tutora."
+            android:textSize="14sp"
+            android:textColor="#888888"
+            android:layout_marginBottom="30dp"
+            android:gravity="center" />
+
+        <!-- Login Form -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:background="@drawable/card_background">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="EMAIL"
+                android:textSize="11sp"
+                android:textColor="#666666"
+                android:letterSpacing="0.1"
+                android:layout_marginBottom="8dp" />
+
+            <EditText
+                android:id="@+id/emailInput"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:hint="vas@email.com"
+                android:textColorHint="#444444"
+                android:textColor="#ffffff"
+                android:textSize="16sp"
+                android:inputType="textEmailAddress"
+                android:background="@drawable/input_background"
+                android:padding="16dp"
+                android:layout_marginBottom="20dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="LOZINKA"
+                android:textSize="11sp"
+                android:textColor="#666666"
+                android:letterSpacing="0.1"
+                android:layout_marginBottom="8dp" />
+
+            <EditText
+                android:id="@+id/passwordInput"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:hint="Unesite lozinku"
+                android:textColorHint="#444444"
+                android:textColor="#ffffff"
+                android:textSize="16sp"
+                android:inputType="textPassword"
+                android:background="@drawable/input_background"
+                android:padding="16dp"
+                android:layout_marginBottom="20dp" />
+
+            <TextView
+                android:id="@+id/statusText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textSize="14sp"
+                android:textColor="#d4af37"
+                android:gravity="center"
+                android:layout_marginBottom="20dp" />
+
+            <Button
+                android:id="@+id/connectButton"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="Prijavi se"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:background="@drawable/button_primary"
+                android:backgroundTint="@null"
+                android:textColor="#000000" />
+
+        </LinearLayout>
+
+        <!-- Footer -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Časovi Online"
+            android:textSize="12sp"
+            android:textColor="#444444"
+            android:gravity="center"
+            android:layout_marginTop="30dp"
+            android:fontFamily="serif" />
+
+    </LinearLayout>
+
+</ScrollView>

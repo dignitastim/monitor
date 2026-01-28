@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Gold/Black Theme to match website -->
+    <color name="gold">#d4af37</color>
+    <color name="gold_dark">#b8962e</color>
+    <color name="gold_light">#e8c547</color>
+
+    <color name="primary">#d4af37</color>
+    <color name="primary_dark">#b8962e</color>
+
+    <color name="background">#000000</color>
+    <color name="background_elevated">#0a0a0a</color>
+    <color name="card">#111111</color>
+    <color name="card_border">#222222</color>
+
+    <color name="text_primary">#ffffff</color>
+    <color name="text_secondary">#888888</color>
+    <color name="text_gold">#d4af37</color>
+
+    <color name="status_active">#22c55e</color>
+    <color name="status_inactive">#666666</color>
+    <color name="danger">#ef4444</color>
+</resources>

@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Database with sensitive student data
+backend/database.json
+backend/database.json.broken
+
+# Build files
+android-app/app/build/
+android-app/.gradle/
+*.apk
+
+# Environment files
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temp files
+*.tar.gz

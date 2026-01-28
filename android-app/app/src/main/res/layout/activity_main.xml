@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- Logo - Full Width Banner -->
+        <ImageView
+            android:id="@+id/logoImage"
+            android:layout_width="match_parent"
+            android:layout_height="140dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="20dp"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:src="@drawable/logo"
+            android:scaleType="fitCenter"
+            android:contentDescription="Časovi Online" />
+
+        <!-- Header with Settings -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Class Monitor"
+                android:textSize="20sp"
+                android:textColor="#d4af37"
+                android:textStyle="bold"
+                android:fontFamily="serif" />
+
+            <!-- Settings Button -->
+            <ImageButton
+                android:id="@+id/settingsButton"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:src="@android:drawable/ic_menu_preferences"
+                android:background="@drawable/button_secondary"
+                android:backgroundTint="@null"
+                android:padding="10dp"
+                android:contentDescription="Settings"
+                android:scaleType="fitCenter" />
+
+        </LinearLayout>
+
+        <!-- Setup Section (shown when not configured) -->
+        <LinearLayout
+            android:id="@+id/setupSection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:padding="24dp"
+            android:layout_marginStart="24dp"
+            android:layout_marginEnd="24dp"
+            android:background="@drawable/card_background">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Podešavanje potrebno"
+                android:textSize="20sp"
+                android:textColor="#d4af37"
+                android:textStyle="bold"
+                android:fontFamily="serif"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ovaj uređaj mora biti registrovan na serveru za praćenje."
+                android:textSize="14sp"
+                android:textColor="#aaaaaa"
+                android:layout_marginBottom="24dp" />
+
+            <Button
+                android:id="@+id/setupButton"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="Podesi uređaj"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:background="@drawable/button_primary"
+                android:backgroundTint="@null"
+                android:textColor="#000000"
+                android:layout_marginBottom="12dp" />
+
+            <Button
+                android:id="@+id/permissionsButton"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="Dozvole aplikacije"
+                android:textSize="16sp"
+                android:background="@drawable/button_secondary"
+                android:backgroundTint="@null"
+                android:textColor="#000000" />
+
+        </LinearLayout>
+
+        <!-- Main Section (shown when configured) -->
+        <LinearLayout
+            android:id="@+id/mainSection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp">
+
+            <!-- Student Info Card -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:background="@drawable/card_background"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="UČENIK"
+                    android:textSize="11sp"
+                    android:textColor="#666666"
+                    android:letterSpacing="0.1"
+                    android:layout_marginBottom="4dp" />
+
+                <TextView
+                    android:id="@+id/studentNameText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Učitavanje..."
+                    android:textSize="20sp"
+                    android:textColor="#ffffff"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+            <!-- Status Card -->
+            <LinearLayout
+                android:id="@+id/statusSection"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="28dp"
+                android:background="@drawable/card_background"
+                android:gravity="center"
+                android:layout_marginBottom="16dp">
+
+                <!-- Status Indicator Circle -->
+                <View
+                    android:id="@+id/statusIndicator"
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:background="@drawable/status_dot_inactive"
+                    android:layout_marginBottom="12dp" />
+
+                <TextView
+                    android:id="@+id/statusText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="NIJE AKTIVNO"
+                    android:textSize="22sp"
+                    android:textColor="#666666"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.05"
+                    android:layout_marginBottom="4dp" />
+
+                <TextView
+                    android:id="@+id/timerText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:textSize="14sp"
+                    android:textColor="#888888" />
+
+            </LinearLayout>
+
+            <!-- PIN Input Card -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:background="@drawable/card_background"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="RODITELJSKI PIN"
+                    android:textSize="11sp"
+                    android:textColor="#666666"
+                    android:letterSpacing="0.1"
+                    android:layout_marginBottom="12dp" />
+
+                <EditText
+                    android:id="@+id/pinInput"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:hint="Unesite PIN"
+                    android:textColorHint="#444444"
+                    android:textColor="#ffffff"
+                    android:textSize="18sp"
+                    android:inputType="numberPassword"
+                    android:gravity="center"
+                    android:background="@drawable/input_background"
+                    android:padding="16dp" />
+
+            </LinearLayout>
+
+            <!-- Action Buttons -->
+            <Button
+                android:id="@+id/startButton"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:text="Pokreni praćenje"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:background="@drawable/button_primary"
+                android:backgroundTint="@null"
+                android:textColor="#000000"
+                android:layout_marginBottom="12dp" />
+
+            <Button
+                android:id="@+id/stopButton"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:text="Zaustavi praćenje"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:background="@drawable/button_danger"
+                android:backgroundTint="@null"
+                android:textColor="#ef4444"
+                android:visibility="gone" />
+
+        </LinearLayout>
+
+        <!-- Footer Info -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Časovi Online"
+            android:textSize="12sp"
+            android:textColor="#444444"
+            android:gravity="center"
+            android:layout_marginTop="30dp"
+            android:layout_marginBottom="24dp"
+            android:fontFamily="serif" />
+
+    </LinearLayout>
+
+</ScrollView>

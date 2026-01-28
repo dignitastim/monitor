@@ -1,0 +1,11 @@
+{
+  "name": "class-monitor-dashboard",
+  "version": "1.0.0",
+  "description": "Dashboard for class monitoring",
+  "scripts": {
+    "start": "npx serve -l 3001"
+  },
+  "dependencies": {
+    "serve": "^14.2.1"
+  }
+}
